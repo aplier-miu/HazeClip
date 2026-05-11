@@ -1,0 +1,4 @@
+weight: "./weights/epoch14.pth"
+input_folder: "./images/"
+output_folder: "./outputs/"
+prompt: "enhance lane lines and traffic signs"  # 你想让模型听懂的话

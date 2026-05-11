@@ -1,0 +1,29 @@
+
+
+setuptools==63.4.1
+
+
+# 核心依赖
+torch==1.13.1
+torchvision==0.14.1
+numpy==1.26.4
+opencv-python==4.6.0.66
+Pillow==9.2.0
+
+# 模型和配置
+omegaconf==2.3.0
+tqdm==4.64.0
+scikit-image==0.22.0
+
+# CLIP 依赖
+ftfy==6.1.1
+regex==2022.8.17
+
+# 前端（选择一个）
+# 选项 1：Gradio（稳定版本）
+gradio==4.20.0
+huggingface-hub==0.19.3
+
+# 数据增强
+albumentations==1.4.11
+einops==0.8.0
